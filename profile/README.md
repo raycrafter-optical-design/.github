@@ -1,10 +1,6 @@
-<p align="center">
-  <img src="logo.png" alt="RayCrafter" width="200">
-</p>
+<h1>RayCrafter</h1>
 
-<h1 align="center">RayCrafter</h1>
-
-<p align="center">
+<p>
   <b>Lens-level optical design for off-the-shelf parts.</b><br>
   Place real lenses on an optical axis, drag them around, and watch the spot diagram, MTF and ray fans update live.
 </p>
