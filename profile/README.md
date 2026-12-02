@@ -15,9 +15,21 @@
   <a href="https://github.com/raycrafter-optical-design/raycrafter">Source</a>
 </p>
 
+RayCrafter is a *lens-level* package: you build simple optical systems by placing real, off-the-shelf lenses and choosing the gaps between them. It is not surface-level lens design software, so there are no curvatures or glass types to tweak and no optimiser. It suits setups such as telescopes, beam expanders and relays.
+
+<p align="center">
+  <img src="../images/Keplerian_telescope_example.jpg" alt="RayCrafter showing a Keplerian telescope" width="800">
+</p>
+
 ```
 pip install raycrafter
 raycrafter
+```
+
+Or with [uv](https://docs.astral.sh/uv/), no install needed:
+
+```
+uvx raycrafter
 ```
 
 > **Status:** pre-alpha. Expect things to change.
